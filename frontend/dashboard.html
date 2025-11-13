@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Dashboard - Counseling System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h2>Welcome, <span id="welcomeUser"></span>!</h2>
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <hr>
+
+        <section class="dashboard-section">
+            <h3>Buat Janji Temu Baru</h3>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="counselorSelect">Pilih Konselor:</label>
+                    <select id="counselorSelect" required>
+                        <option value="">Memuat konselor...</option>
+                    </select>
+                </div>
+
+                <div id="counselorAvailabilityInfo" class="availability-info">
+                    </div>
+
+                <div class="form-group">
+                    <label for="sessionTime">Pilih Waktu Sesuai Jadwal di Atas:</label>
+                    <input type="datetime-local" id="sessionTime" required>
+                </div>
+                <button type="submit">Booking Sekarang</button>
+                <div id="bookingMessage"></div>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="dashboard-section">
+            <h3>Daftar Konselor Tersedia</h3>
+            <div id="counselorsList" class="data-list">
+                <p>Memuat daftar konselor...</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="dashboard-section">
+            <h3>Janji Temu Saya (Scheduled)</h3>
+            <div id="scheduledAppointmentsList" class="data-list">
+                <p>Memuat janji temu...</p>
+            </div>
+        </section>
+        
+        <section class="dashboard-section">
+            <h3>Riwayat Sesi (Completed)</h3>
+            <div id="completedAppointmentsList" class="data-list">
+                <p>Memuat riwayat sesi...</p>
+            </div>
+        </section>
+
+    </div>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
